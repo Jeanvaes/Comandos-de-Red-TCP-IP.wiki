@@ -29,11 +29,18 @@ f. Un administrador de red digita el comando de red mostrado en la Figura 6.
 R//=
 
 g. Un administrador de red digita el comando de red mostrado en la Figura 7. 
-¿Qué significa Traza? ¿Qué indica el número de saltos? 
+¿Qué significa Traza? ¿Qué indica el número de saltos?
+ 
 R//=
+
 ¿Qué significa el <1 ms en cada salto?
+
 R//=
+
 ¿Para qué se realiza una Traza?
+
 R//=
+
 ¿En qué momento es útil utilizar el comando Tracert?
+
 R//=
