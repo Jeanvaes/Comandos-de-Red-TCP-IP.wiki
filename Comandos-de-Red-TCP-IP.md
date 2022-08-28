@@ -72,7 +72,7 @@ R//= Una traza es la forma de obtener tráfico de red que se hace desde la fuent
 
 ¿Qué indica el número de saltos?
 
-R//=Indica la cantidad de nodos o hosts por los que puede pasar el paquete antes de ser eliminado, devuelto a su origen o descaartado. Esto se hace para evitar que el paquete se mueva indefinidamente por el internet.
+R//=El numero de saltos indica la cantidad de nodos o hosts por los que puede pasar el paquete antes de ser eliminado, devuelto a su origen o descartado. Esto se hace para evitar que el paquete se mueva indefinidamente por el internet.
 
 ¿Qué significa el <1 ms en cada salto?
 
@@ -80,11 +80,11 @@ R//= Este numero representa el tiempo que le tomo al paquete ir hasta el nodo y 
 
 ¿Para qué se realiza una Traza?
 
-R//=Para saber el camino que toman los paquetes para llegar a su destino, también saber la latencia de cada salto, o sea de nodo a nodo, por los que pasan los paquetes para llegar al destino.
+R//=Se realiza una traza para saber el camino que toman los paquetes para llegar a su destino, también saber la latencia de cada salto, es decir de nodo a nodo, por los que pasan los paquetes para llegar al destino.
 
 ¿En qué momento es útil utilizar el comando Tracert?
 
-R//= Este es útil cuando se quiere saber por cuales nodos se mueve el paquete antes de llegar a su destino, también poder saber si hay algún error en la red o a cual nodo pudo llegar.
+R//= El comando tracert es útil cuando se quiere saber por cuales nodos se mueve el paquete antes de llegar a su destino, también poder saber si hay algún error en la red o a cual nodo pudo llegar.
 
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/tracert
 
