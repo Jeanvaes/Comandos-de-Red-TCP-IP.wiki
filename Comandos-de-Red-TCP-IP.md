@@ -42,7 +42,9 @@ Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interf
 
 ![e](https://user-images.githubusercontent.com/93943264/187082226-68622b4d-af3f-40b7-b378-74b85027ec06.jpg)
 
-R//=
+R//= El Destino de Red, es la dirección IP de la red final a la que se quiere enviar paquetes. La Mascara de Red es la una dirección para identificar la red en la que esta el host final. La Puerta de Acceso es una dirección IP del dispositivo que el host de destino utiliza para conectarse al internet o a otra red remota. La interfaz se refiere a la dirección IP de la interfaz por donde deben salir los paquetes para llegar a su destino. Por ultimo, la métrica representa la cantidad de saltos necesarios para que el paquete llegue a su destino, el numero menor es la ruta preferida.
+
+https://www.redeszone.net/tutoriales/redes-cable/tabla-enrutamiento-router-que-es/ 
 
 - **F.** Un administrador de red digita el comando de red mostrado en la Figura 6. 
 ¿Para qué sirve esa información? ¿Realiza la misma función de netstat –p TCP?
