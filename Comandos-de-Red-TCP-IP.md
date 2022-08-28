@@ -49,10 +49,10 @@ https://www.redeszone.net/tutoriales/redes-cable/tabla-enrutamiento-router-que-e
 - **F.** Un administrador de red digita el comando de red mostrado en la Figura 6. 
 ¿Para qué sirve esa información? ¿Realiza la misma función de netstat –p TCP?
 
-![f](https://user-images.githubusercontent.com/93943264/187082231-c8e6c829-2e4a-4e68-a095-0121e509e66d.jpg)
+<img width="421" alt="f" src="https://user-images.githubusercontent.com/93943264/187091330-6ec5acc5-2b93-4e10-8594-9826c45e40c5.PNG">
 
-
-R//=
+R//= El comando **netstat/** nos da todas la estadísticas de las actividades de la red. Como lo son el **Protocolo**(Proto) el protocolo que utiliza. La **dirección local** que es la dirección IP de mi computadora o en la que se digito el comando, además de su puerto. La **dirección remota** representa el host al que esta conectado y también el protocolo como el https o el wsd. Por ultimo el **estado**, que si esta establecida la conexión, en espera o CLOSE_WAIT.
+Con respecto al comando **netstat –p TCP**, este a diferencia de **netstat/**, solo muestra las actividades que utilizan el protocolo TCP, o el protocolo que se especifique.
 
 - **G.** Un administrador de red digita el comando de red mostrado en la Figura 7. 
 ¿Qué significa Traza? ¿Qué indica el número de saltos?
