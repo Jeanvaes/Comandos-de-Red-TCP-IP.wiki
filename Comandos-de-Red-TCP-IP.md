@@ -47,7 +47,7 @@ https://www.ibm.com/docs/es/aix/7.2?topic=routing-static-dynamic
 
 Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interfaz, Métrica.
 
-R//= **El Destino de Red**, es la dirección IP de la red final a la que se quiere enviar paquetes. **La Mascara de Red** es la una dirección para identificar la red en la que esta el host final. **La Puerta de Acceso** es una dirección IP del dispositivo que el host de destino utiliza para conectarse al internet o a otra red remota. **La interfaz** se refiere a la dirección IP de la interfaz por donde deben salir los paquetes para llegar a su destino. Por ultimo, **la métrica** representa la cantidad de saltos necesarios para que el paquete llegue a su destino, el numero menor es la ruta preferida.
+R//= **El Destino de Red**, es la dirección IP de la red final a la que se quiere enviar paquetes. **La Mascara de Red** es la dirección para identificar la red en la que esta el host final. **La Puerta de Acceso** es una dirección IP del dispositivo que el host de destino utiliza para conectarse al internet o a otra red remota. **La interfaz** se refiere a la dirección IP de la interfaz por donde deben salir los paquetes para llegar a su destino. Por ultimo, **la métrica** representa la cantidad de saltos necesarios para que el paquete llegue a su destino, el numero menor es la ruta preferida.
 
 https://www.redeszone.net/tutoriales/redes-cable/tabla-enrutamiento-router-que-es/ 
 
