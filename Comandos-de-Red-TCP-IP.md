@@ -51,26 +51,28 @@ https://www.redeszone.net/tutoriales/redes-cable/tabla-enrutamiento-router-que-e
 
 ![f](https://user-images.githubusercontent.com/93943264/187091755-9aabf0b1-9805-4f99-9c32-d80fea8c3edd.jpg)
 
-R//= El comando **netstat/** nos da todas la estadísticas de las actividades de la red. Como lo son el **Protocolo**(Proto) el protocolo que utiliza. La **dirección local** que es la dirección IP de mi computadora o en la que se digito el comando, además de su puerto. La **dirección remota** representa el host al que esta conectado y también el protocolo como el https o el wsd. Por ultimo el **estado**, que si esta establecida la conexión, en espera o CLOSE_WAIT.
+R//= El comando **netstat/** nos da todas la estadísticas de las actividades de la red. Como lo son el **Protocolo**(Proto) el protocolo que utiliza. La **dirección local** que es la dirección IP de mi computadora o en la que se digito el comando, además de su puerto. La **dirección remota** representa el host al que esta conectado y también el protocolo como el https o el wsd. Por ultimo el **estado**, que si esta establecida la conexión, en espera, CLOSE_WAIT, etc.
 Con respecto al comando **netstat –p TCP**, este a diferencia de **netstat/**, solo muestra las actividades que utilizan el protocolo TCP, o el protocolo que se especifique.
 
+https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/netstat
+
 - **G.** Un administrador de red digita el comando de red mostrado en la Figura 7. 
-¿Qué significa Traza? ¿Qué indica el número de saltos?
  
 ![g](https://user-images.githubusercontent.com/93943264/187082247-2188744e-8d1a-43a4-87d2-fdfd40163e62.jpg)
 
+¿Qué indica el número de saltos?
+R//=
+
+¿Qué indica el número de saltos?
 R//=
 
 ¿Qué significa el <1 ms en cada salto?
-
 R//=
 
 ¿Para qué se realiza una Traza?
-
 R//=
 
 ¿En qué momento es útil utilizar el comando Tracert?
-
 R//=
 
 ## Parte 3: Poniendo en práctica comandos de red TCP/IP para Linux.
