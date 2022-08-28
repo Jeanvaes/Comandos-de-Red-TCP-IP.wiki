@@ -17,7 +17,7 @@ R//= Como se puede observar en la primera línea de código el comando "google.c
 
 ![b](https://user-images.githubusercontent.com/93943264/187082188-0ed050f5-244d-4c1a-8247-2274577cdc11.jpg)
 
-R//=
+R//= Tiempo de espera para esta solicitud, quiere decir que el paquete que se envió no pudo llegar a su destino o simplemente no se recibió una comprobación de que al destino le haya llegado el paquete, por lo tanto se puede ver que los 4 paquetes se perdieron, por lo tato no hay forma de comunicar con la dirección IP 198.164.1.1.
 
 - **C.** Un administrador de red digita el comando de red mostrado en la Figura 3. 
 Explique el significado de: (1) bytes=32, (2)tiempo=7ms, y (3)TTL=64.
