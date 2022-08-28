@@ -17,14 +17,14 @@ R//= Como se puede observar en la primera línea de código el comando "google.c
 
 ![b](https://user-images.githubusercontent.com/93943264/187082188-0ed050f5-244d-4c1a-8247-2274577cdc11.jpg)
 
-R//= Tiempo de espera para esta solicitud, quiere decir que el paquete que se envió no pudo llegar a su destino o simplemente no se recibió una comprobación de que al destino le haya llegado el paquete, esto durante un tiempo predeterminado de 1 segundo, por lo tanto se puede ver que los 4 paquetes se perdieron, por lo tato no hay forma de comunicar con la dirección IP 198.164.1.1.
+R//= **Tiempo de espera para esta solicitud**, quiere decir que el paquete que se envió no pudo llegar a su destino o simplemente no se recibió una comprobación de que al destino le haya llegado el paquete, esto durante un tiempo predeterminado de 1 segundo, por lo tanto se puede ver que los 4 paquetes se perdieron, por lo tato no hay forma de comunicar con la dirección IP 198.164.1.1.
 
 - **C.** Un administrador de red digita el comando de red mostrado en la Figura 3. 
 Explique el significado de: (1) bytes=32, (2)tiempo=7ms, y (3)TTL=64.
 
 ![c](https://user-images.githubusercontent.com/93943264/187082211-a33386bf-1352-4c00-93dd-733f3e6d37df.jpg)
 
-R//= bytes=32, nos da información acerca del tamaña del paquete que se envió, en Windows el tamaño predeterminado es 32 bytes, pero en Linux es 64 bytes. Con respecto al tiempo=7ms, nos quiere decir el tiempo de ida y vuelta que el paquete se demoro, en este caso el máximo fue 7 milisegundos y el mínimo 3 milisegundos, si algún paquete hubiera excedido 1 segundo, el paquete seria expuesto como perdido. Por ultimo,  TTL=64 lo cual es el time to live, que nos permite evitar que el paquete viaje infinitamente por el internet, entonces el 64 nos representa la cantidad de tiempo del paquete, el cual disminuye por 1 cada vez que pasa por un router. También conocidos como saltos de host en host, en este caso solo puede hacer 64 saltos antes de ser eliminado, el paquete.
+R//= **bytes=32**, nos da información acerca del tamaña del paquete que se envió, en Windows el tamaño predeterminado es 32 bytes, pero en Linux es 64 bytes. Con respecto al **tiempo=7ms**, nos quiere decir el tiempo de ida y vuelta que el paquete se demoro, en este caso el máximo fue 7 milisegundos y el mínimo 3 milisegundos, si algún paquete hubiera excedido 1 segundo, el paquete seria expuesto como perdido. Por ultimo,  **TTL=64** lo cual es el time to live, que nos permite evitar que el paquete viaje infinitamente por el internet, entonces el 64 nos representa la cantidad de tiempo del paquete, el cual disminuye por 1 cada vez que pasa por un router. También conocidos como saltos de host en host, en este caso solo puede hacer 64 saltos antes de ser eliminado, el paquete.
 
 www.seabrookewindows.com
 
@@ -33,7 +33,7 @@ www.seabrookewindows.com
 
 ![d](https://user-images.githubusercontent.com/93943264/187082220-81c9781c-3b07-4707-97d2-c59bea64fe6d.jpg)
 
-R//= Esta la dirección IP 192.168.1.1 con dirección física 00-0c-f1-86-5e-b9, también esta la 192.168.1.229 con dirección física 00-80-ad-04-4e-29. En cuanto al direccionamiento dinámico, también llamado enrutamiento dinámico. El direccionamiento es el proceso que hace un router para enviar paquetes a su destino. El direccionamiento dinámico, hace que la tabla de direccionamiento sea actualizada constantemente por daemons (programas de segundo plano que no son ejecutables por el usuario), ya que la red puede cambiar y estos siempre buscan el mejor camino para transmitir paquetes.
+R//= Esta la dirección IP 192.168.1.1 con dirección física 00-0c-f1-86-5e-b9, también esta la 192.168.1.229 con dirección física 00-80-ad-04-4e-29. En cuanto al **direccionamiento dinámico**, también llamado enrutamiento dinámico. El direccionamiento es el proceso que hace un router para enviar paquetes a su destino. El direccionamiento dinámico, hace que la tabla de direccionamiento sea actualizada constantemente por daemons (programas de segundo plano que no son ejecutables por el usuario), ya que la red puede cambiar y estos siempre buscan el mejor camino para transmitir paquetes.
 
 https://www.ibm.com/docs/es/aix/7.2?topic=routing-static-dynamic
 
@@ -42,7 +42,7 @@ Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interf
 
 ![e](https://user-images.githubusercontent.com/93943264/187082226-68622b4d-af3f-40b7-b378-74b85027ec06.jpg)
 
-R//= El Destino de Red, es la dirección IP de la red final a la que se quiere enviar paquetes. La Mascara de Red es la una dirección para identificar la red en la que esta el host final. La Puerta de Acceso es una dirección IP del dispositivo que el host de destino utiliza para conectarse al internet o a otra red remota. La interfaz se refiere a la dirección IP de la interfaz por donde deben salir los paquetes para llegar a su destino. Por ultimo, la métrica representa la cantidad de saltos necesarios para que el paquete llegue a su destino, el numero menor es la ruta preferida.
+R//= **El Destino de Red**, es la dirección IP de la red final a la que se quiere enviar paquetes. **La Mascara de Red** es la una dirección para identificar la red en la que esta el host final. **La Puerta de Acceso** es una dirección IP del dispositivo que el host de destino utiliza para conectarse al internet o a otra red remota. **La interfaz** se refiere a la dirección IP de la interfaz por donde deben salir los paquetes para llegar a su destino. Por ultimo, **la métrica** representa la cantidad de saltos necesarios para que el paquete llegue a su destino, el numero menor es la ruta preferida.
 
 https://www.redeszone.net/tutoriales/redes-cable/tabla-enrutamiento-router-que-es/ 
 
