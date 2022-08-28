@@ -35,11 +35,12 @@ www.seabrookewindows.com
 
 R//= Esta la dirección IP 192.168.1.1 con dirección física 00-0c-f1-86-5e-b9, también esta la 192.168.1.229 con dirección física 00-80-ad-04-4e-29. En cuanto al direccionamiento dinámico, también llamado enrutamiento dinámico. El direccionamiento es el proceso que hace un router para enviar paquetes a su destino. El direccionamiento dinámico, hace que la tabla de direccionamiento sea actualizada constantemente por daemons (programas de segundo plano que no son ejecutables por el usuario), ya que la red puede cambiar y estos siempre buscan el mejor camino para transmitir paquetes.
 
+https://www.ibm.com/docs/es/aix/7.2?topic=routing-static-dynamic
+
 - **E.** Un administrador de red digita el comando de red mostrado en la Figura 5. 
 Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interfaz, Métrica.
 
 ![e](https://user-images.githubusercontent.com/93943264/187082226-68622b4d-af3f-40b7-b378-74b85027ec06.jpg)
-
 
 R//=
 
