@@ -10,7 +10,7 @@
 
 ![a](https://user-images.githubusercontent.com/93943264/187082176-c2469dc3-17a1-4598-b0e6-57723596c550.jpg)
 
-R//=
+R//= Como se puede observar en la primera línea de código el comando "google.com.co", lo cual es el nombre de dominio de la dirección IP que aparece en corchetes 216.239.37.99. En pocos palabras google.com.co es lo mismo que escribir la IP que esta entre corchetes, la cual es la dirección IP de google, esta también puede cambiar.
 
 - **B.** Un administrador de red digita el comando de red mostrado en la Figura 2. 
 ¿Qué quiere decir Tiempo de espera agotado para esta solicitud?
