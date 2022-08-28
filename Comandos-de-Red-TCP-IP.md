@@ -19,7 +19,7 @@ R//= Como se puede observar en la primera línea de código el comando "google.c
 
 ¿Qué quiere decir Tiempo de espera agotado para esta solicitud?
 
-R//= **Tiempo de espera agotado para esta solicitud**, quiere decir que el paquete que se envió no pudo llegar a su destino o simplemente no se recibió una comprobación de que al destino le haya llegado el paquete, esto durante un tiempo predeterminado de 1 segundo, por lo tanto se puede ver que los 4 paquetes se perdieron, por lo tato no hay forma de comunicar con la dirección IP 198.164.1.1.
+R//= **Tiempo de espera agotado para esta solicitud**, quiere decir que el paquete que se envió no pudo llegar a su destino o simplemente no se recibió una comprobación de que al destino le haya llegado el paquete, esto durante un tiempo predeterminado de 1 segundo, por lo tanto se puede ver que los 4 paquetes se perdieron, por ende no hay forma de comunicar con la dirección IP 198.164.1.1.
 
 - **C.** Un administrador de red digita el comando de red mostrado en la Figura 3. 
 
