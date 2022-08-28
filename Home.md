@@ -24,7 +24,7 @@ Explique el significado de: (1) bytes=32, (2)tiempo=7ms, y (3)TTL=64.
 
 ![c](https://user-images.githubusercontent.com/93943264/187082211-a33386bf-1352-4c00-93dd-733f3e6d37df.jpg)
 
-R//= bytes=32, nos da información acerca del tamaña del paquete que se envió, en Windows el tamaño predeterminado es 32 bytes, pero en Linux es 64 bytes. Con respecto al tiempo=7ms, nos quiere decir el tiempo de ida y vuelta que el paquete se demoro, en este caso el máximo fue 7 milisegundos y el mínimo 3 milisegundos, si algún paquete hubiera excedido 1 segundo, el paquete seria expuesto como perdido. Por ultimo,  TTL=64 lo cual es el time to live, que nos permite evitar que el paquete viaje infinitamente por el internet, entonces el 64 nos representa la cantidad de tiempo del paquete, el cual disminuye por 1 cada vez que pasa por un router.
+R//= bytes=32, nos da información acerca del tamaña del paquete que se envió, en Windows el tamaño predeterminado es 32 bytes, pero en Linux es 64 bytes. Con respecto al tiempo=7ms, nos quiere decir el tiempo de ida y vuelta que el paquete se demoro, en este caso el máximo fue 7 milisegundos y el mínimo 3 milisegundos, si algún paquete hubiera excedido 1 segundo, el paquete seria expuesto como perdido. Por ultimo,  TTL=64 lo cual es el time to live, que nos permite evitar que el paquete viaje infinitamente por el internet, entonces el 64 nos representa la cantidad de tiempo del paquete, el cual disminuye por 1 cada vez que pasa por un router. También conocidos como saltos de host en host, en este caso solo puede hacer 64 saltos antes de ser eliminado, el paquete.
 
 www.seabrookewindows.com
 
@@ -33,8 +33,7 @@ www.seabrookewindows.com
 
 ![d](https://user-images.githubusercontent.com/93943264/187082220-81c9781c-3b07-4707-97d2-c59bea64fe6d.jpg)
 
-
-R//=
+R//= Esta la dirección IP 192.168.1.1 con dirección física 00-0c-f1-86-5e-b9, también esta la 192.168.1.229 con dirección física 00-80-ad-04-4e-29.
 
 - **E.** Un administrador de red digita el comando de red mostrado en la Figura 5. 
 Explique los términos Destino de red, Máscara de red, Puerta de acceso, Interfaz, Métrica.
