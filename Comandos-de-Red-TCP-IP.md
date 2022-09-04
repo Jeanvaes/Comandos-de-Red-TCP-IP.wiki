@@ -89,3 +89,101 @@ R//= El comando tracert es útil cuando se quiere saber por cuales nodos se muev
 https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/tracert
 
 ## Parte 3: Poniendo en práctica comandos de red TCP/IP para Linux.
+
+A continuación, se describen los comandos de red más utilizados en la administración y diagnóstico de redes en ambientes Linux.
+
+### VNStat
+
+Es uno de los comandos de red más completos. Nos permite monitorizar el tráfico de red desde la consola. Entre sus características se encuentran las siguientes:
+* Recoge los datos del kernel en lugar del propio interfaz.
+* Tiene la capacidad de almacenar la información recogida.
+* Es posible configurarlo para que escuche el tráfico de forma diaria o por época de facturación.
+* Es posible configurar la salida de VNStat para que genere gráficos por consola.
+
+### Ping
+
+Usado para determinar si es accesible un host como puede ser una página web. También se puede usar con los siguientes añadidos:
+* **-c**: Para determinar la cantidad de paquetes que realizará en ping.
+* **-i**: Para establecer el intervalo de tiempo entre cada paquete, el cual es de 1s por defecto.
+* **-s**: Para delimitar el tamaño de los paquetes
+
+### Traceroute
+
+Permite determinar el camino realizado por un paquete desde el origen hasta el destino, así como la latencia y pérdida de datos.
+
+### Arp
+
+Este comando sirve para modificar y ver la tabla ARP, la cual recoge los mapeos entre la dirección IP y la dirección MAP, sólo ve las conexiones en nuestra LAN.
+
+### Curl y wget
+
+Son comandos indispensables para hacer peticiones HTTP, HTTPS, o FTP a servidores remotos. Permite descargar páginas web enteras con el fin de verificar su contenido.
+
+### Netstat
+
+Este comando identifica todas las conexiones TCP y UDP abiertas en una máquina.
+
+Nos permite conocer la siguiente información:
+* Tablas de rutas para conocer nuestras interfaces de red y las salidas de las mismas.
+* Estadísticas Ethernet que nos muestran los paquetes enviados, los recibidos y los posibles errores.
+* Saber el ID del proceso que está siendo utilizado por la conexión.
+
+### Whois
+
+Este comando es utilizado para consultar datos sobre dominios, tales como su dueño, fecha de caducidad del dominio, datos de contacto, etc.
+
+### SSH
+
+Permite a cualquier usuario ejecutar terminales en máquinas remotas de forma segura como si estuviera en red local. Para permitir que un equipo remoto se conecte a nuestro servidor vía SSH se debe instalar y configurar un servidor SSH como FreeSSHd.
+
+### TCPDump
+
+Es un comando avanzado utilizado para inspeccionar el tráfico de las diferentes interfaces de una máquina y así poder obtener los paquetes intercambiados.
+
+### Ngrep
+
+Es un TCPDump con un filtro de subcadenas de texto en tiempo real. Se suele utilizar para procesar los ficheros generados por tcpdump, wireshark, etc.
+
+### NMAP
+
+Se utiliza para escanear redes y determinar qué hosts están activos en una red y hace diversos tipos de escaneos.
+
+### Netcat
+
+Es el comando de red más versátil que existe y uno de los más ligeros. Es una herramienta pensada para usarse como destino de una redirección. Sirve para enviar o recibir información de una conexión.
+
+### Lsof
+
+Sirve para identificar qué ficheros tienen abierto un proceso y saber qué puertos tiene abiertos un proceso concreto en ejecución.
+
+### IPtraf
+
+Es un comando especializado para obtener estadísticas de tráfico que pasa por una interfaz, permite ver en detalle el tráfico por pareja de conexión en tiempo real.
+
+### IPerf
+
+Nos ayuda a realizar un análisis y medición del rendimiento de los hosts y muestra el ancho de banda disponible.
+
+### IP
+
+Permite manipular temas relacionados a las direcciones IP de las interfaces de red, políticas de routing en el equipo Linux, gestionar túneles VPN y mucho más.
+
+### Nslookup
+
+Es un comando que nos permite obtener nombres de dominio y/o direcciones IP en base a lo que está registrado en el DNS.
+
+### Hostname
+
+Permite obtener o establecer un hostname o nombres de dominio DNS, utilizado para configurar hosts dinámicos u obtener información respecto a un host específico.
+
+### Ifconfig
+
+Permite poner direcciones IP, gestionar interfaces, configurar las interfaces y todo lo relacionado con la propia red.
+
+### Iwconfig
+
+Sirve para configurar específicamente a las interfaces de red inalámbricas como las tarjetas de red. Puede ser usado para configurar parámetros de red inalámbrica como el SSID y la frecuencia.
+
+## Referencias
+* https://www.redeszone.net/tutoriales/redes-cable/comandos-basicos-redes-linux/
+* https://pandorafms.com/blog/es/comandos-de-red/
