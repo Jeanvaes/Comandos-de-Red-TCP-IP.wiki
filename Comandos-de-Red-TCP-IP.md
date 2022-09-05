@@ -40,9 +40,21 @@ Una vez instalado el software de cliente telnet en un equipo se podrá establece
 Este comando nos permite manipular todo lo relacionado a tablas de enrutamiento de red donde se encontraran atributos como Destino de red, Máscara de red, Puerta de enlace, Interfaz y Métrica.
 
 ### arp
+
+El comando ARP (Address Resolution Protocol) es usado para mostrar y modificar las tablas de conversión de direcciones IP en direcciones físicas.
+
 ### nbtstat
+
+Este comando está disponible solo si el Protocolo de Internet (TCP/IP) está instalado como un componente en las propiedades de un adaptador de red en Conexiones de red. Nos permite ver las estadísticas del protocolo NetBIOS sobre TCP/IP (NetBT), las tablas de nombres NetBIOS para la computadora local, las computadoras remotas y la caché.
+
 ### netsh
+
+Este es uno de los comandos más fuertes en el área de redes, ya que permita de manera local o remota, mostrar o modificar la configuración de red de una computadora en ejecución.
+
 ### getmac
+
+Como lo dice su nombre, obtiene las direcciones MAC (Media Access Control) que tienen asociadas los adaptadores de red.
+
 
 ## Parte 2: Poniendo en práctica los comandos de red TCP/IP para Windows.
 
