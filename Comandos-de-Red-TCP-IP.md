@@ -2,6 +2,47 @@
 
 ## Parte 1: Comandos de Red TCP/IP.
 
+### ipconfig
+
+El objetivo de este comando es obtener información respecto a la configuración de red TCP/IP y actualizar el protocolo de configuración dinámica de host (DHCP) y del sistema de nombres de dominio (DNS).
+Para mostrar la configuración de TCP/IP completa para todos los adaptadores, se escribirá ipconfig /all.
+
+### ping
+
+Ping es un acrónimo de Packet Internet Groper que en español se traduce a un buscador de paquetes en redes. Este comando es una herramienta de diagnóstico que permite verificar el estado de un host local o remoto, aunque su mayor uso es el de verificar conectividad a internet.
+
+### tracert
+
+Es una herramienta de diagnostico para determinar la ruta tomada hacia un destino mediante el uso de solicitudes eso del protocolo CMP o mensajes ICMPv6 al destino con valores de campo de tiempo de vida (TTL) que se mantienen incrementando.
+La función de este comando es enviar un mensaje de solicitud de eco con un TTL de 1 que aumentara en 1 con cada mensaje subsecuente hasta recibir respuesta del objetivo o agotar el número máximo de saltos.
+
+### netstat
+
+Muestra las conexiones TCP activas, estos son:
+**netstat -e -s:** Para mostrar tanto las estadísticas de Ethernet como las estadísticas de todos los protocolos
+**netstat -s -p tcp udp:** Para mostrar las estadísticas solo para los protocolos TCP y UDP
+**netstat -o 5:** Para mostrar las conexiones TCP activas y los ID de proceso cada 5 segundos
+**netstat -n -o:** Para mostrar las conexiones TCP activas y los ID de proceso en forma numérica
+
+### pathping
+
+Este comando envía una serie de mensajes de solicitud de eco, a cada enrutador y calcula el grado de pérdida de paquetes en cualquier enrutador o enlace determinado para obtener información sobre la latencia de red, de esta manera se pueden determinar cuales tienen problemas de red.
+
+### telnet
+
+Una vez instalado el software de cliente telnet en un equipo se podrá establecer comunicación a este de forma remota ejecutando el comando telnet desde otro equipo.
+
+### net
+
+
+### route
+
+Este comando nos permite manipular todo lo relacionado a tablas de enrutamiento de red donde se encontraran atributos como Destino de red, Máscara de red, Puerta de enlace, Interfaz y Métrica.
+
+### arp
+### nbtstat
+### netsh
+### getmac
 
 ## Parte 2: Poniendo en práctica los comandos de red TCP/IP para Windows.
 
@@ -185,5 +226,6 @@ Permite poner direcciones IP, gestionar interfaces, configurar las interfaces y 
 Sirve para configurar específicamente a las interfaces de red inalámbricas como las tarjetas de red. Puede ser usado para configurar parámetros de red inalámbrica como el SSID y la frecuencia.
 
 ## Referencias
+* https://openwebinars.net/blog/20-comandos-de-red-mas-importantes-en-windows/
 * https://www.redeszone.net/tutoriales/redes-cable/comandos-basicos-redes-linux/
 * https://pandorafms.com/blog/es/comandos-de-red/
