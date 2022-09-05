@@ -34,6 +34,7 @@ Una vez instalado el software de cliente telnet en un equipo se podrá establece
 
 ### net
 
+Actualiza la base de datos y modifica las directivas de seguridad de contraseñas de los usuarios.
 
 ### route
 
